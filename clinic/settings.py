@@ -176,4 +176,4 @@ EMAIL_USE_TLS = True
 EMAIL_HOST_USER = 'malikdani5127860@gmail.com'  # Your actual email address
 EMAIL_HOST_PASSWORD = 'sbkgxzmholqnbvwa'  # Your app password, not your regular Gmail password
 DEFAULT_FROM_EMAIL = 'MediCare Clinic <danishmalik512140@gmail.com>'
-ADMIN_EMAIL = 'aasim0008@gmail.com'  # Email where you want to receive notifications
+ADMIN_EMAIL = 'aasim00008@gmail.com'  # Email where you want to receive notifications
