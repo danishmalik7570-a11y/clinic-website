@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MediCare Clinic offers comprehensive healthcare services with expert doctors and modern facilities. Book your appointment today.">
+    <meta name="keywords" content="medical clinic, healthcare, doctors, appointment, cardiology, neurology, dental care">
+    <title>MediCare Clinic - Your Health, Our Priority</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../static/assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../static/style.css">
+    <!-- Django CSRF -->
+    {% csrf_token %}
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <h2>Medi<span>Care</span></h2>
+        </div>
+    </div>
+    
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Medi<span>Care</span></h1>
+            </div>
+            <nav>
+                <div class="menu-toggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="appointment-btn">Book Appointment</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide-1">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h2>Your Health Is Our <span>Priority</span></h2>
+                            <p>Experience quality healthcare with our team of expert doctors and state-of-the-art facilities.</p>
+                            <a href="#contact" class="btn primary-btn">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide-2">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h2>Expert <span>Medical Care</span></h2>
+                            <p>Our team of specialists ensures you receive the best treatment tailored to your needs.</p>
+                            <a href="#services" class="btn primary-btn">Our Services</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide-3">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h2>Modern <span>Facilities</span></h2>
+                            <p>Equipped with advanced technology to provide accurate diagnosis and effective treatments.</p>
+                            <a href="#about" class="btn primary-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide slide-4">
+                    <div class="container">
+                        <div class="hero-content">
+                            <h2>Patient <span>Centered Care</span></h2>
+                            <p>We focus on creating a comfortable and supportive environment for all our patients.</p>
+                            <a href="#reviews" class="btn primary-btn">Patient Stories</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h3>Our Services</h3>
+                <h2>Comprehensive <span>Healthcare Services</span></h2>
+                <p>We offer a wide range of medical services to meet the diverse needs of our patients</p>
+            </div>
+
+            <div class="swiper services-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h3>Cardiology</h3>
+                            <p>Comprehensive heart care services including diagnosis, treatment, and prevention of heart diseases.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Neurology</h3>
+                            <p>Expert diagnosis and treatment of disorders of the nervous system including the brain and spinal cord.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-tooth"></i>
+                            </div>
+                            <h3>Dental Care</h3>
+                            <p>Complete dental services from routine check-ups to advanced procedures for all age groups.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Ophthalmology</h3>
+                            <p>Comprehensive eye examinations and treatments for various eye conditions and diseases.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-bone"></i>
+                            </div>
+                            <h3>Orthopedics</h3>
+                            <p>Specialized care for musculoskeletal system including bones, joints, ligaments, tendons, and muscles.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-stethoscope"></i>
+                            </div>
+                            <h3>Primary Care</h3>
+                            <p>Day-to-day healthcare needs including preventive care, health maintenance, and chronic condition management.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="../static/assets/download (28).jpeg" alt="MediCare Team of Doctors" loading="lazy">
+                    <div class="experience-badge">
+                        <span>20+</span>
+                        <p>Years of Experience</p>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-header left-align">
+                        <h3>About Us</h3>
+                        <h2>Providing <span>Quality Healthcare</span> Since 2003</h2>
+                    </div>
+                    <p>MediCare Clinic has been a pioneer in providing accessible and quality healthcare services to our community. Our mission is to enhance the health and wellbeing of the people we serve.</p>
+                    <p>We take pride in our team of experienced doctors, nurses and support staff who are dedicated to delivering personalized care to each patient.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-user-md"></i>
+                            <div>
+                                <h4>Expert Doctors</h4>
+                                <p>Our team consists of highly qualified specialists.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-hospital"></i>
+                            <div>
+                                <h4>Modern Facilities</h4>
+                                <p>Equipped with the latest medical technology.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-ambulance"></i>
+                            <div>
+                                <h4>Emergency Services</h4>
+                                <p>24/7 emergency care when you need it most.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-procedures"></i>
+                            <div>
+                                <h4>Patient-Centered Approach</h4>
+                                <p>Personalized care for every patient.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn primary-btn">Make an Appointment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <h3>Testimonials</h3>
+                <h2>What Our <span>Patients Say</span></h2>
+                <p>Read about the experiences of some of our satisfied patients</p>
+            </div>
+
+            <div class="swiper reviews-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Review Cards -->
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"The doctors at MediCare Clinic were extremely professional and caring. I felt comfortable throughout my treatment and the results were excellent."</p>
+                            <div class="patient-info">
+                                <img src="../static/assets/download (28).jpeg" alt="Patient" loading="lazy">
+                                <div>
+                                    <h4>Sarah Johnson</h4>
+                                    <span>Cardiology Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More review cards... -->
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Updated for Django -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h3>Contact Us</h3>
+                <h2>Book Your <span>Appointment</span> Today</h2>
+                <p>We are here to provide you with more information and answer any questions you may have</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>123 Medical Avenue, Healthcare City, HC 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (123) 456-7890</p>
+                            <p>+1 (123) 456-7891</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@medicareclinic.com</p>
+                            <p>appointments@medicareclinic.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Monday-Friday: 8:00 AM - 8:00 PM</p>
+                            <p>Saturday: 9:00 AM - 5:00 PM</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="appointmentForm" method="post" action="{% url 'book_appointment' %}">
+                        {% csrf_token %}
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Full Name" style="color: black;" required>
+                            <span class="floating-label">Full Name</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email Address" style="color: black;" required>
+                            <span class="floating-label">Email Address</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" style="color: black;" required>
+                            <span class="floating-label">Phone Number</span>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="dental">Dental Care</option>
+                                <option value="ophthalmology">Ophthalmology</option>
+                                <option value="orthopedics">Orthopedics</option>
+                                <option value="primary">Primary Care</option>
+                            </select>
+                            <span class="floating-label">Select Service</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            <span class="floating-label">Your Message</span>
+                        </div>
+                        <button type="submit" class="btn primary-btn">
+                            <span>Book Appointment</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        
+                        {% if messages %}
+                        <div class="django-messages">
+                            {% for message in messages %}
+                                <div class="message {{ message.tags }}">
+                                    <i class="fas fa-{% if message.tags == 'success' %}check-circle{% elif message.tags == 'error' %}exclamation-circle{% else %}info-circle{% endif %}"></i>
+                                    <span>{{ message }}</span>
+                                </div>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>Medi<span>Care</span></h2>
+                    <p>Your Health, Our Priority</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#services">Cardiology</a></li>
+                        <li><a href="#services">Neurology</a></li>
+                        <li><a href="#services">Dental Care</a></li>
+                        <li><a href="#services">Ophthalmology</a></li>
+                        <li><a href="#services">Orthopedics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Medical Avenue, Healthcare City, HC 12345</p>
+                    <p><i class="fas fa-phone-alt"></i> +1 (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@medicareclinic.com</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 MediCare Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Contact via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat with us</span>
+</a>
+    <!-- Back to Top Button -->
+    <a href="#" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="../static/script.js"></script>
+</body>
+</html>
