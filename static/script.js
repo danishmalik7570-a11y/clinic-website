@@ -682,7 +682,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.querySelector('.hero-content')?.classList.add('animated');
     
     // Log initialization complete
-    console.log('MediCare Clinic - All scripts initialized successfully');
+    console.log('Azramaternintyclinic- All scripts initialized successfully');
 });
 
 // ==============================

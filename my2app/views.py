@@ -60,11 +60,11 @@ def book_appointment(request):
                 )
                 
                 # Send confirmation to patient
-                patient_subject = 'Your Appointment Request - MediCare Clinic'
+                patient_subject = 'Your Appointment Request - Azra Maternity clinic'
                 patient_message = f"""
                 Dear {name},
                 
-                Thank you for booking an appointment with MediCare Clinic. We have received your request for {service_display}.
+                Thank you for booking an appointment with Azra Maternity clinic. We have received your request for {service_display}.
                 
                 Our team will review your request and contact you shortly to confirm the appointment details.
                 
@@ -72,10 +72,10 @@ def book_appointment(request):
                 Service: {service_display}
                 Message: {message_text}
                 
-                If you have any questions, please contact us at info@medicareclinic.com or call +1 (123) 456-7890.
+                If you have any questions, please contact us at Azramaternityclinic@gmail.com or call +315-5492690.
                 
                 Best regards,
-                MediCare Clinic Team
+                Azra Maternity clinic Team
                 """
                 
                 send_mail(

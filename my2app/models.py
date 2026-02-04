@@ -3,18 +3,18 @@ from django.db import models
 class Appointment(models.Model):
     """Appointment model for storing patient appointment requests"""
     SERVICE_CHOICES = [
-        ('cardiology', 'Cardiology'),
-        ('neurology', 'Neurology'),
-        ('dental', 'Dental Care'),
-        ('ophthalmology', 'Ophthalmology'),
-        ('orthopedics', 'Orthopedics'),
-        ('primary', 'Primary Care'),
+        ('Normal Vaginal Delivery', 'Normal Vaginal Delivery'),
+        ('Ultrasound Services ', 'Ultrasound Services'),
+        ('Abdominal Ultrasound Services ', 'Abdominal Ultrasound Services'),
+        ('Pelvic Ultrasound Services', 'Pelvic Ultrasound Services'),
+        ('TVS Ultrasound', 'TVS Ultrasound'),
+    
     ]
     
     name = models.CharField(max_length=100)
     email = models.EmailField()
     phone = models.CharField(max_length=20)
-    service = models.CharField(max_length=20, choices=SERVICE_CHOICES)
+    service = models.CharField(max_length=50, choices=SERVICE_CHOICES)
     message = models.TextField()
     created_at = models.DateTimeField(auto_now_add=True)
     is_processed = models.BooleanField(default=False)

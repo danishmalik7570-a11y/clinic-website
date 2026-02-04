@@ -1,18 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MediCare Clinic offers comprehensive healthcare services with expert doctors and modern facilities. Book your appointment today.">
-    <meta name="keywords" content="medical clinic, healthcare, doctors, appointment, cardiology, neurology, dental care">
-    <title>MediCare Clinic - Your Health, Our Priority</title>
+    <meta name="description"
+        content="MediCare Clinic offers comprehensive healthcare services with expert doctors and modern facilities. Book your appointment today.">
+    <meta name="keywords"
+        content="medical clinic, healthcare, doctors, appointment, cardiology, neurology, dental care">
+
+    <title>Azra Maternity Home</title>
+    <link rel="icon" type="image/png" href="../static/assets/download (30).jpeg">
     <!-- Favicon -->
     <link rel="shortcut icon" href="../static/assets/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Font Awesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <!-- Swiper CSS -->
     <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
     <!-- Custom CSS -->
@@ -20,20 +26,21 @@
     <!-- Django CSRF -->
     {% csrf_token %}
 </head>
+
 <body>
     <!-- Page Loader -->
     <div class="page-loader">
         <div class="loader-content">
             <div class="loader-spinner"></div>
-            <h2>Medi<span>Care</span></h2>
+            <h2>Azra<span>Maternity Home</span></h2>
         </div>
     </div>
-    
+
     <!-- Header Section -->
     <header>
         <div class="container">
             <div class="logo">
-                <h1>Medi<span>Care</span></h1>
+                <h1>Azra <span>Maternity Home</span></h1>
             </div>
             <nav>
                 <div class="menu-toggle" aria-label="Toggle Menu">
@@ -58,8 +65,12 @@
                 <div class="swiper-slide slide-1">
                     <div class="container">
                         <div class="hero-content">
-                            <h2>Your Health Is Our <span>Priority</span></h2>
-                            <p>Experience quality healthcare with our team of expert doctors and state-of-the-art facilities.</p>
+                            <h2>Dr. <span>Ayesha Amjad</span></h2>
+                            <li>MBBS RMP</li>
+                            <li>UMDC FAISLABAD</li>
+                            <li>SWMO THQ HOSPITAL LALIAN</li>
+                            <li>WMO YASIR CLINIC LALIAN</li><br>
+                            <p>Onilne Consultation Available</p>
                             <a href="#contact" class="btn primary-btn">Book Appointment</a>
                         </div>
                     </div>
@@ -68,7 +79,11 @@
                     <div class="container">
                         <div class="hero-content">
                             <h2>Expert <span>Medical Care</span></h2>
-                            <p>Our team of specialists ensures you receive the best treatment tailored to your needs.</p>
+                            <p>Women's healthcare focuses on the medical needs and well-being of women, including
+                                reproductive health, maternal care,
+                                and disease prevention. It ensures access to specialized treatments, screenings, and
+                                wellness programs for overall
+                                health.</p>
                             <a href="#services" class="btn primary-btn">Our Services</a>
                         </div>
                     </div>
@@ -77,7 +92,8 @@
                     <div class="container">
                         <div class="hero-content">
                             <h2>Modern <span>Facilities</span></h2>
-                            <p>Equipped with advanced technology to provide accurate diagnosis and effective treatments.</p>
+                            <p>Equipped with advanced technology to provide accurate diagnosis and effective treatments.
+                            </p>
                             <a href="#about" class="btn primary-btn">Learn More</a>
                         </div>
                     </div>
@@ -103,7 +119,7 @@
         <div class="container">
             <div class="section-header">
                 <h3>Our Services</h3>
-                <h2>Comprehensive <span>Healthcare Services</span></h2>
+                <h2>Gynecologist <span>Healthcare Services</span></h2>
                 <p>We offer a wide range of medical services to meet the diverse needs of our patients</p>
             </div>
 
@@ -111,62 +127,66 @@
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-heartbeat"></i>
+                            <div class="service-image">
+                                <img src="/static/assets/01.jpg" alt="Service 1">
                             </div>
-                            <h3>Cardiology</h3>
-                            <p>Comprehensive heart care services including diagnosis, treatment, and prevention of heart diseases.</p>
-                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            <div class="service-content">
+                                <h3>Normal Vaginal Delivery</h3>
+                                <p>We are giving the services of normal vaginal delivery.</p>
+                                <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-brain"></i>
+                            <div class="service-image">
+                                <img src="/static/assets/02.jpg" alt="Service 2">
                             </div>
-                            <h3>Neurology</h3>
-                            <p>Expert diagnosis and treatment of disorders of the nervous system including the brain and spinal cord.</p>
-                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            <div class="service-content">
+                                <h3>Ultrasound Services</h3>
+                                <p>Ultrasound services provide high-quality imaging for medical diagnostics, pregnancy
+                                    monitoring, and organ assessments.</p>
+                                <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-tooth"></i>
+                            <div class="service-image">
+                                <img src="/static/assets/03.jpg" alt="Service 3">
                             </div>
-                            <h3>Dental Care</h3>
-                            <p>Complete dental services from routine check-ups to advanced procedures for all age groups.</p>
-                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            <div class="service-content">
+                                <h3>Abdominal Ultrasound Services</h3>
+                                <p>Abdominal ultrasound services use sound waves to create images of organs like the
+                                    liver and pancreas.</p>
+                                <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-eye"></i>
+                            <div class="service-image">
+                                <img src="/static/assets/04.jpg" alt="Service 4">
                             </div>
-                            <h3>Ophthalmology</h3>
-                            <p>Comprehensive eye examinations and treatments for various eye conditions and diseases.</p>
-                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            <div class="service-content">
+                                <h3>Pelvic Ultrasound Services</h3>
+                                <p>This services provide imaging of the uterus, and bladder to assess reproductive
+                                    health abnormalities.</p>
+                                <a href="#contact" class="btn secondary-btn">Book Now</a>
+                            </div>
                         </div>
                     </div>
                     <div class="swiper-slide">
                         <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-bone"></i>
+                            <div class="service-image">
+                                <img src="/static/assets/05.jpg" alt="Service 5">
                             </div>
-                            <h3>Orthopedics</h3>
-                            <p>Specialized care for musculoskeletal system including bones, joints, ligaments, tendons, and muscles.</p>
-                            <a href="#contact" class="btn secondary-btn">Book Now</a>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="service-card">
-                            <div class="service-icon">
-                                <i class="fas fa-stethoscope"></i>
+                            <div class="service-content">
+                                <h3>TVS Ultrasound</h3>
+                                <p>TVS ultrasound is a specialized imaging technique that provides detailed views of the
+                                    female reproductive organs.</p>
+                                <a href="#contact" class="btn secondary-btn">Book Now</a>
                             </div>
-                            <h3>Primary Care</h3>
-                            <p>Day-to-day healthcare needs including preventive care, health maintenance, and chronic condition management.</p>
-                            <a href="#contact" class="btn secondary-btn">Book Now</a>
                         </div>
                     </div>
                 </div>
@@ -177,30 +197,114 @@
         </div>
     </section>
 
+    <!-- <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h3>Our Services</h3>
+                <h2>Gynecologist <span>Healthcare Services</span></h2>
+                <p>We offer a wide range of medical services to meet the diverse needs of our patients</p>
+            </div>
+
+            <div class="swiper services-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h3>Normal Vaginal Delivery</h3>
+                            <p>We are giving the services of normal vaginal
+                                delivery.<br />
+                                Spontaneous vaginal delivery.<br />
+                                Induced vaginal delivery.<br /></p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Ultrasound Services</h3>
+                            <p>Ultrasound services provide high-quality imaging for
+                                medical diagnostics, pregnancy monitoring, and organ
+                                assessments.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-tooth"></i>
+                            </div>
+                            <h3>Abdominal Ultrasound Services</h3>
+                            <p>Abdominal ultrasound services use sound waves to create
+                                images of organs like the liver and pancreas.
+                            </p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Pelvic Ultrasound Services</h3>
+                            <p>This services provide imaging of the
+                                uterus, and bladder to assess reproductive
+                                health abnormalities.
+                            </p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="service-card">
+                            <div class="service-icon">
+                                <i class="fas fa-bone"></i>
+                            </div>
+                            <h3>TVS Ultrasound</h3>
+                            <p>TVS ultrasound is a specialized imaging
+                                technique that provides detailed views of the female
+                                reproductive organs.</p>
+                            <a href="#contact" class="btn secondary-btn">Book Now</a>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section> -->
+
     <!-- About Us Section -->
     <section id="about" class="about-section">
         <div class="container">
             <div class="about-wrapper">
                 <div class="about-image">
-                    <img src="../static/assets/download (28).jpeg" alt="MediCare Team of Doctors" loading="lazy">
+                    <img src="../static/assets/doctor.jpeg" alt="MediCare Team of Doctors" loading="lazy">
                     <div class="experience-badge">
-                        <span>20+</span>
+                        <span>10+</span>
                         <p>Years of Experience</p>
                     </div>
                 </div>
                 <div class="about-content">
                     <div class="section-header left-align">
                         <h3>About Us</h3>
-                        <h2>Providing <span>Quality Healthcare</span> Since 2003</h2>
+                        <h2>Providing <span>Azra Maternity Home</span> Since 2024</h2>
                     </div>
-                    <p>MediCare Clinic has been a pioneer in providing accessible and quality healthcare services to our community. Our mission is to enhance the health and wellbeing of the people we serve.</p>
-                    <p>We take pride in our team of experienced doctors, nurses and support staff who are dedicated to delivering personalized care to each patient.</p>
-                    
+                    <p>Azra Maternity Home has been a pioneer in providing accessible and quality healthcare services to
+                        our
+                        community. Our mission is to enhance the health and wellbeing of the people we serve.</p>
+                    <p>We take pride in our team of experienced doctors, nurses and support staff who are dedicated to
+                        delivering personalized care to each patient.</p>
+
                     <div class="about-features">
                         <div class="feature">
                             <i class="fas fa-user-md"></i>
                             <div>
-                                <h4>Expert Doctors</h4>
+                                <h4>Expert Doctor</h4>
                                 <p>Our team consists of highly qualified specialists.</p>
                             </div>
                         </div>
@@ -226,7 +330,7 @@
                             </div>
                         </div>
                     </div>
-                    
+
                     <a href="#contact" class="btn primary-btn">Make an Appointment</a>
                 </div>
             </div>
@@ -254,23 +358,64 @@
                                 <i class="fas fa-star"></i>
                                 <i class="fas fa-star"></i>
                             </div>
-                            <p>"The doctors at MediCare Clinic were extremely professional and caring. I felt comfortable throughout my treatment and the results were excellent."</p>
+                            <p>"The doctors at Azra Maternity Home were extremely professional and caring. I felt
+                                comfortable throughout my treatment and the results were excellent."</p>
                             <div class="patient-info">
-                                <img src="../static/assets/download (28).jpeg" alt="Patient" loading="lazy">
+                                <img src="../static/assets/hello.jpeg" alt="Patient" loading="lazy">
                                 <div>
-                                    <h4>Sarah Johnson</h4>
-                                    <span>Cardiology Patient</span>
+                                    <h4>Rukhama Ali</h4>
+                                    <span>Gynecologist Patient</span>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"The staff at Azra Clinic were kind, respectful, and ensured I was well looked after.
+                                Azra Maternity's team made the whole process smooth and stress-free for me."</p>
+                            <div class="patient-info">
+                                <img src="../static/assets/usama9.jpeg" alt="Patient" loading="lazy">
+                                <div>
+                                    <h4>Fatima Abbas</h4>
+                                    <span>Gynecologist Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- More review cards... -->
+                    <div class="swiper-slide">
+                        <div class="review-card">
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p>"The team at Azra Maternity Home showed great compassion and professionalism at every
+                                step.
+                                They made sure I was informed, comfortable, and confident throughout the entire
+                                process."</p>
+                            <div class="patient-info">
+                                <img src="../static/assets/usama10.jpeg" alt="Patient" loading="lazy">
+                                <div>
+                                    <h4>Aiman Fatima</h4>
+                                    <span>Gynecologist Patient</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+
+                    </div>
                 </div>
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
-            </div>
-        </div>
     </section>
 
     <!-- Contact Section - Updated for Django -->
@@ -288,32 +433,32 @@
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
                             <h4>Our Location</h4>
-                            <p>123 Medical Avenue, Healthcare City, HC 12345</p>
+                            <p>Chaudhary House St # 4, Chiniot City Town Faislabad,Faisalabad Road,Chiniot</p>
                         </div>
                     </div>
                     <div class="info-item">
-                        <i class="fas fa-phone-alt"></i>
+                    <i class="fa-solid fa-phone"></i>
                         <div>
                             <h4>Call Us</h4>
-                            <p>+1 (123) 456-7890</p>
-                            <p>+1 (123) 456-7891</p>
+                            <p>+315-5492690</p>
+                            <p>+328-1997914</p>
                         </div>
                     </div>
                     <div class="info-item">
                         <i class="fas fa-envelope"></i>
                         <div>
                             <h4>Email Us</h4>
-                            <p>info@medicareclinic.com</p>
-                            <p>appointments@medicareclinic.com</p>
+                            <p>Ayeshaa071@gmail.com</p>
+                            <p>Azramaternityclinic@gmail.com</p>
                         </div>
                     </div>
                     <div class="info-item">
                         <i class="fas fa-clock"></i>
                         <div>
                             <h4>Opening Hours</h4>
-                            <p>Monday-Friday: 8:00 AM - 8:00 PM</p>
-                            <p>Saturday: 9:00 AM - 5:00 PM</p>
-                            <p>Sunday: Closed</p>
+                            <p>Monday-Sunday: 9:00 AM - 2:00 PM</p>
+                            <p>Saturday: 3:00 PM - 8:00 PM</p>
+                            <!-- <p>Sunday: Closed</p> -->
                         </div>
                     </div>
                 </div>
@@ -322,45 +467,58 @@
                     <form id="appointmentForm" method="post" action="{% url 'book_appointment' %}">
                         {% csrf_token %}
                         <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Full Name" style="color: black;" required>
+                            <label for="Full name">full name</label>
+                            <input type="text" id="name" name="name" placeholder="Full Name" style="color: black;"
+                                required>
+
                             <span class="floating-label">Full Name</span>
                         </div>
                         <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Email Address" style="color: black;" required>
+                            <label for="Full name">EMail</label>
+
+                            <input type="email" id="email" name="email" placeholder="Email Address"
+                                style="color: black;" required>
                             <span class="floating-label">Email Address</span>
                         </div>
                         <div class="form-group">
-                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" style="color: black;" required>
+                            <label for="Phone">Phone NO</label>
+
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" style="color: black;"
+                                required>
                             <span class="floating-label">Phone Number</span>
                         </div>
                         <div class="form-group">
                             <select id="service" name="service" required>
                                 <option value="" disabled selected>Select Service</option>
-                                <option value="cardiology">Cardiology</option>
-                                <option value="neurology">Neurology</option>
-                                <option value="dental">Dental Care</option>
-                                <option value="ophthalmology">Ophthalmology</option>
-                                <option value="orthopedics">Orthopedics</option>
-                                <option value="primary">Primary Care</option>
+                                <option value="Normal Vaginal Delivery">Normal Vaginal Delivery</option>
+                                <option value="Ultrasound Services">Ultrasound Services</option>
+                                <option value="Abdominal Ultrasound Services">Abdominal Ultrasound Services</option>
+                                <option value="Pelvic Ultrasound Services">Pelvic Ultrasound Services</option>
+                                <option value="orthopedics">TVS Ultrasound</option>
+
                             </select>
                             <span class="floating-label">Select Service</span>
                         </div>
                         <div class="form-group">
-                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            <label for="Note Message">Note Message</label>
+
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5"
+                                required></textarea>
                             <span class="floating-label">Your Message</span>
                         </div>
                         <button type="submit" class="btn primary-btn">
                             <span>Book Appointment</span>
                             <i class="fas fa-arrow-right"></i>
                         </button>
-                        
+
                         {% if messages %}
                         <div class="django-messages">
                             {% for message in messages %}
-                                <div class="message {{ message.tags }}">
-                                    <i class="fas fa-{% if message.tags == 'success' %}check-circle{% elif message.tags == 'error' %}exclamation-circle{% else %}info-circle{% endif %}"></i>
-                                    <span>{{ message }}</span>
-                                </div>
+                            <div class="message {{ message.tags }}">
+                                <i
+                                    class="fas fa-{% if message.tags == 'success' %}check-circle{% elif message.tags == 'error' %}exclamation-circle{% else %}info-circle{% endif %}"></i>
+                                <span>{{ message }}</span>
+                            </div>
                             {% endfor %}
                         </div>
                         {% endif %}
@@ -375,8 +533,11 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <h2>Medi<span>Care</span></h2>
+                    <h2>Azra <span>Maternity Home</span></h2>
                     <p>Your Health, Our Priority</p>
+                    <p>Caring for You, Always.</p>
+                    
+
                 </div>
                 <div class="footer-links">
                     <h3>Quick Links</h3>
@@ -391,36 +552,38 @@
                 <div class="footer-services">
                     <h3>Our Services</h3>
                     <ul>
-                        <li><a href="#services">Cardiology</a></li>
-                        <li><a href="#services">Neurology</a></li>
-                        <li><a href="#services">Dental Care</a></li>
-                        <li><a href="#services">Ophthalmology</a></li>
-                        <li><a href="#services">Orthopedics</a></li>
+                        <li><a href="#services">Normal Vaginal Deliver</a></li>
+                        <li><a href="#services">Ultrasound Services</a></li>
+                        <li><a href="#services">Abdominal Ultrasound Services</a></li>
+                        <li><a href="#services">Pelvic Ultrasound Services</a></li>
+                        <li><a href="#services">TVS Ultrasound</a></li>
+
                     </ul>
                 </div>
                 <div class="footer-contact">
                     <h3>Contact Info</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> 123 Medical Avenue, Healthcare City, HC 12345</p>
-                    <p><i class="fas fa-phone-alt"></i> +1 (123) 456-7890</p>
-                    <p><i class="fas fa-envelope"></i> info@medicareclinic.com</p>
+                    <p><i style="margin-right: 5px;" class="fas fa-map-marker-alt"></i>Chaudhary House St # 4, Chiniot City Town
+                        Faislabad,Faisalabad Road,Chiniot</p><br>
+                    <p><i class="fa-solid fa-phone"></i>+315-5492690</p>
+                    <p><i class="fa-solid fa-phone"></i> +328-1997914</p><br>
+                    <p><i class="fas fa-envelope"></i>Ayeshaa071@gmail.com </p>
+
                     <div class="social-icons">
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61572486797584&rdid=mbd746zt6FSLSOzV#" aria-label="Facebook"><i class="fa-brands fa-square-facebook fa-2x"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram fa-2x"></i></a>         
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2023 MediCare Clinic. All Rights Reserved.</p>
+                <p>&copy; 2024 Azra Maternity Home. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Contact via WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-    <span class="whatsapp-tooltip">Chat with us</span>
-</a>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/message/TGS72STBCLX3H1?autoload=1&app_absent=0" class="whatsapp-float" target="_blank" aria-label="Contact via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
     <!-- Back to Top Button -->
     <a href="#" id="backToTop" aria-label="Back to top">
         <i class="fas fa-chevron-up"></i>
@@ -431,4 +594,5 @@
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
     <script src="../static/script.js"></script>
 </body>
+
 </html>

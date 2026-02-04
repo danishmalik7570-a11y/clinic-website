@@ -33,7 +33,7 @@ body {
 
 a {
     text-decoration: none;
-    color: var(--dark-color);
+   
 }
 
 ul {
@@ -169,6 +169,7 @@ header .container {
     margin-left: 30px;
 }
 
+
 .nav-links a {
     font-weight: 500;
     color: var(--text-dark);
@@ -212,20 +213,46 @@ header .container {
     position: relative;
 }
 
+/* .slide-1 {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/BG1\ \(1\).jpeg') no-repeat center center/cover;
+    height: auto;
+    width: 100%;
+} */
 .slide-1 {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./assets/1\ \(2\).jpeg') no-repeat center center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/4.jpg');
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+        height: auto;
+        width: 100%;
 }
 
 .slide-2 {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./assets/2\ \(2\).jpeg') no-repeat center center/cover;
+background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/usama.jpg');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+    height: auto;
+    width: 100%;
 }
 
 .slide-3 {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./assets/3\ \(2\).jpeg') no-repeat center center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/usama3\ \(2\).jpeg') ;
+    background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+      
+        width: 100%;
+
 }
 
 .slide-4 {
-    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./assets/4\ \(2\).jpeg') no-repeat center center/cover;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/usama8.jpg');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: cover;
+       height: auto;
+    width: 100%;
 }
 
 .hero-content {
@@ -271,10 +298,100 @@ header .container {
     opacity: 1;
     background: var(--primary-color);
 }
-
+/* ================================================================================== */
 /* Services Section */
+
+/* Section height to make it cover full screen */
 .services-section {
-    background-color: var(--light-color);
+    padding: 80px 0;
+    min-height: 120vh; /* Height of the entire section */
+}
+
+/* Swiper container padding */
+.services-swiper {
+    padding: 20px 0 50px;
+}
+
+/* VIP Card Styling */
+.service-card {
+    background-color: var(--white);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+     height: 102vh;/* Height of the card increased to 60vh */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Card Hover Effects */
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-dark);
+}
+
+/* Image Styling */
+.service-image {
+    width: 100%;
+    height: 60%; /* Image takes the top part of the card */
+    overflow: hidden;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image covers the area properly */
+    border-radius: 15px 15px 0 0; /* Rounded top corners */
+}
+
+/* Service Content Styling */
+.service-content {
+    padding: 20px;
+    height: 40%; /* Content area takes the remaining space */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.service-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.service-content p {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.service-content a {
+    margin-top: auto; /* Button is pushed to the bottom */
+}
+
+/* Button Styling */
+.secondary-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background-color: var(--primary-color-dark);
+    color: black;
+}
+
+/* .services-section { */
+    /* background-color: var(--light-color);
 }
 
 .services-swiper {
@@ -323,8 +440,8 @@ header .container {
 
 .service-card p {
     margin-bottom: 20px;
-}
-
+} */
+/* ====================================================================================== */
 /* About Section */
 .about-wrapper {
     display: grid;
@@ -554,7 +671,13 @@ header .container {
 .info-item p {
     margin-bottom: 5px;
 }
-
+.info-item p::before{
+    content: ".";
+    position: relative;
+    top: -5px;
+    right: 3px;
+    font-weight: 900;
+}
 .contact-form {
     background-color: var(--white);
     border-radius: 15px;
@@ -1146,4 +1269,11 @@ footer {
         bottom: 20px;
         right: 20px;
     }
+}
+.social-icons{
+        margin-top: 20px;
+}
+.social-icons>a{
+margin-left:15px;
+    color: white;
 }

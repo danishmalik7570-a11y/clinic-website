@@ -168,12 +168,23 @@ DATABASES = {
 # CSRF_COOKIE_HTTPONLY = False
 
 
-# Email Configuration 
+# Email Configuration
+# EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+# EMAIL_HOST = 'localhost'
+# EMAIL_PORT = 1025
+ADMINS = [('Ayesha', 'Azramaternityclinic@gmail.commalikdani5127860@gmail.com')]
+
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.gmail.com'  # For Gmail
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = 'malikdani5127860@gmail.com'  # Your actual email address
-EMAIL_HOST_PASSWORD = 'sbkgxzmholqnbvwa'  # Your app password, not your regular Gmail password
-DEFAULT_FROM_EMAIL = 'MediCare Clinic <danishmalik512140@gmail.com>'
-ADMIN_EMAIL = 'aasim00008@gmail.com'  # Email where you want to receive notifications
+EMAIL_HOST_USER = 'Azramaternityclinic@gmail.com'  # Your actual email address
+EMAIL_HOST_PASSWORD = 'bsklomeiafmxzcvw'  # Your app password, not your regular Gmail password
+DEFAULT_FROM_EMAIL = 'Azramaternityclinic@gmail.com'  # Email where you want to receive notifications
+
+ADMIN_EMAIL = 'Azramaternityclinic@gmail.com'  # Email where you want to receive notifications
+
+import logging
+
+logger = logging.getLogger('django')
+logger.setLevel(logging.DEBUG)
